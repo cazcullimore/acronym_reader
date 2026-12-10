@@ -1,0 +1,8 @@
+::highlight(acronym-reader) {
+  text-decoration: underline dotted #00897b 2px;
+}
+
+::highlight(acronym-reader-definition) {
+  background-color: #ffe58a;
+  color: #211b0e;
+}
